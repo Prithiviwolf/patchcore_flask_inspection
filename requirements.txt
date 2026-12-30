@@ -1,0 +1,13 @@
+Flask>=3.0
+requests>=2.31
+Pillow>=10.0
+numpy>=1.26
+matplotlib>=3.8
+torch==2.7.1
+torchvision==0.22.1
+timm
+faiss-cpu
+scipy
+scikit-learn
+click
+tqdm
