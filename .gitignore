@@ -1,0 +1,1 @@
+venv/\n.venv/\n__pycache__/\nmodels/\nvendor_patchcore/\npatchcore_mvtec_models.tar.gz\nuploads/*\nstatic/results/*\n
